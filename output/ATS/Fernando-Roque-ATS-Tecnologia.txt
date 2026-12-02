@@ -1,0 +1,52 @@
+Fernando Roque dos Santos
+Desenvolvimento Web, Python e Automação de Processos
+São José dos Pinhais, PR — Telefone: (41) 99647-2197
+E-mail: fernando_roquedossantos@hotmail.com
+LinkedIn: linkedin.com/in/fernandoroquedossantos
+Portfólio: fernandoroque.netlify.app — GitHub: github.com/FernandoRS99
+Objetivo profissional
+Oportunidades de nível inicial em desenvolvimento web, Python e automação de processos.
+Resumo profissional
+Profissional em transição para tecnologia, com disciplinas de Engenharia da Computação concluídas e experiência prática em projetos de estudo e ferramentas aplicadas à manutenção industrial. Mais de 19 anos de atuação técnica contribuem para a análise de problemas, definição de requisitos e validação funcional. Conhecimentos em HTML, CSS, JavaScript e fundamentos de Python, com projetos desenvolvidos com apoio de IA na geração e revisão de código.
+Conhecimentos técnicos
+Conhecimentos aplicados em projetos web: HTML5, HTML semântico, formulários, CSS3, Flexbox, interfaces responsivas e JavaScript; Git, GitHub, GitHub Pages e Netlify.
+Fundamentos de Python: variáveis, tipos de dados, operadores, estruturas condicionais, repetição e funções.
+Tecnologias presentes em projetos e estudos com apoio de IA: Python, FastAPI, Jinja2, React, Vite, Node.js, Express, SQL e SQLite. Ferramentas: VS Code, Cursor e OpenAI/Codex.
+Experiência de domínio: manutenção industrial, PCM, SAP, SAP IW41, SAP MM e TOTVS Datasul; especificação de regras de negócio e testes funcionais.
+Projetos de software
+Participação na definição de problemas, requisitos, regras de negócio, testes funcionais e evolução das soluções. Geração, revisão e depuração de código com apoio de IA.
+Dashboard PCM — Sistema de gestão de manutenção
+Ordens de serviço, indicadores mensais, perfis de acesso, importação SAP e banco SQLite. Tecnologias: React, Vite, Node.js, Express, SQLite e Chart.js.
+MyCart — Aplicativo local de carteira de investimentos
+Migração de controles de planilha para aplicação com lançamentos, aportes e acompanhamento de renda passiva. Tecnologias: Python, FastAPI, Jinja2, SQLite, HTML, CSS, JavaScript e PyInstaller. Código privado; apresentação pública sem dados sensíveis.
+IW41 App — Apoio a apontamentos no SAP
+Interface para rotinas de apontamento de manutenção. Tecnologias: HTML, CSS, JavaScript e SAP GUI Script.
+Otimização dos apontamentos pelos técnicos, com aumento da eficiência e da precisão dos dados. Redução de 80% no tempo por ordem apontada, antes entre 20 e 50 minutos, conforme o tamanho da ordem.
+Escala de Trabalho 3x3
+Calendário web para organização de turnos, com identificação visual por cores. Tecnologias: HTML, CSS e JavaScript. Portfólio: fernandoroque.netlify.app.
+Formação acadêmica
+Engenharia da Computação — Faculdade Descomplica
+Disciplinas concluídas. Colação de grau prevista para 17/12/2026.
+Técnico em Eletromecânica Industrial — SENAI
+Conclusão: 2011.
+Cursos e certificações
+Front-end Web — DevMedia, 159 h (2026). Cursos em HTML e CSS, incluindo HTML semântico, formulários e Flexbox.
+Python — DevMedia, certificado de competências, 37 h (setembro/2026), com 239 exercícios resolvidos.
+Introduction to Cybersecurity — Cisco Networking Academy, concluído em julho/2026.
+Módulos acadêmicos — Descomplica: Object-Oriented Developer (240 h, 2026), Smart Data Structures (240 h, 2026) e Cloud Platform (240 h, 2026).
+Banco de dados — módulos acadêmicos, Descomplica: DB Developer (160 h, 2023) e Tuning de BD (160 h, 2026).
+Excel 2016 Básico, Intermediário e Avançado — Fundação Bradesco, 65 h.
+Experiência profissional
+Eletromecânico Industrial — In-Haus Industrial
+Atuação no Grupo Boticário, São José dos Pinhais, PR. 09/2023 – Atual.
+Diagnóstico e manutenção de sistemas eletromecânicos e utilidades; suporte a CLPs Siemens, sensores, instrumentação, inversores e soft starters.
+Gestão de ordens de manutenção em SAP e elaboração de relatórios técnicos.
+Supervisor PCM / Técnico Mecânico — Caltec Química Industrial
+Itaperuçu, PR. 04/2015 – 03/2023.
+Planejamento de manutenção, supervisão da equipe de lubrificação e gestão de ordens de serviço e histórico de falhas no TOTVS Datasul.
+Eletromecânico — Polionda
+São José dos Pinhais, PR. 2012 – 2014.
+Manutenção eletromecânica em extrusoras e injetoras CNC, sistemas pneumáticos e hidráulicos, motores e bombas.
+Experiências anteriores: Mecânico de Manutenção — BrasilSat Harald (2011–2012); Mecânico de Manutenção — Caltec Química Industrial (2009–2011); Auxiliar de Manutenção — empresa terceirizada, atuação na Votorantim Cimentos (2008–2009); Menor Aprendiz — AMBEV (2007–2008).
+Idiomas
+Inglês técnico: leitura avançada de documentação técnica, escrita intermediária e conversação básica.

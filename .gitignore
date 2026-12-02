@@ -1,0 +1,7 @@
+# Extrações e imagens de revisão local não fazem parte do site público.
+output/_build/faculdade_certificados.json
+output/_build/certificados_revisao/
+output/_build/rendered/
+output/_build/verificacao.json
+output/_build/__pycache__/
+output/_build/

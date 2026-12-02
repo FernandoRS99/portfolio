@@ -2,19 +2,18 @@
 
 Portfólio desenvolvido para apresentar projetos reais criados durante meus estudos em desenvolvimento web e engenharia de software.
 
-Sou Técnico Eletromecânico com mais de 19 anos de experiência em manutenção industrial e concluinte de Engenharia da Computação. Desenvolvo aplicações web e ferramentas digitais que conectam manutenção, PCM, SAP e automação ao software.
+Sou Técnico Eletromecânico com mais de 19 anos de experiência em manutenção industrial. Concluí as disciplinas de Engenharia da Computação, com colação de grau prevista para 17/12/2026. Desenvolvo aplicações web e ferramentas digitais que conectam manutenção, PCM, SAP e automação ao software.
 
 Os projetos foram construídos com apoio de ferramentas de inteligência artificial, especialmente OpenAI/Codex, para estudo, geração e revisão de código. Minha participação inclui a definição dos problemas, requisitos, regras de negócio, testes funcionais e evolução das soluções. Continuo aprofundando minha autonomia técnica nas tecnologias utilizadas.
 
 ---
 
-## Projeto Online
+## Currículos
 
-Acesse as versões publicadas:
+- [Manutenção industrial e PCM](curriculo.html): experiência em manutenção eletromecânica, utilidades e planejamento de manutenção.
+- [Tecnologia](curriculo-tecnologia.html): projetos de desenvolvimento web, Python e automação.
 
-- Portfólio de Projetos: https://fernandoroque.netlify.app/
-- Currículo Online: https://fernandoroque.netlify.app/curriculo.html
-- Espelho GitHub Pages: https://fernandors99.github.io/portfolio/
+Cada página oferece versões em PDF e Word. Os currículos apresentam informações profissionais e links de contato para candidaturas.
 
 ---
 
@@ -76,6 +75,8 @@ Tecnologias: HTML, CSS e JavaScript.
 ### IW41 App
 
 Interface desenvolvida para apoiar o processo de apontamento de manutenção relacionado à transação IW41 do SAP.
+
+Otimização dos apontamentos pelos técnicos, com aumento da eficiência e da precisão dos dados. Redução de 80% no tempo por ordem apontada, antes entre 20 e 50 minutos, conforme o tamanho da ordem. Resultado operacional informado pelo titular em 02/12/2026; esta revisão não realizou medição independente.
 
 Integração entre manutenção industrial e desenvolvimento de software.
 
