@@ -7,14 +7,14 @@ Portfólio: fernandoroque.netlify.app — GitHub: github.com/FernandoRS99
 Objetivo profissional
 Oportunidades de nível inicial em desenvolvimento web, Python e automação de processos.
 Resumo profissional
-Profissional em transição para tecnologia, com disciplinas de Engenharia da Computação concluídas e experiência prática em projetos de estudo e ferramentas aplicadas à manutenção industrial. Mais de 19 anos de atuação técnica contribuem para a análise de problemas, definição de requisitos e validação funcional. Conhecimentos em HTML, CSS, JavaScript e fundamentos de Python, com projetos desenvolvidos com apoio de IA na geração e revisão de código.
+Profissional em transição para tecnologia, com disciplinas de Engenharia da Computação concluídas e experiência prática em projetos de estudo e ferramentas aplicadas à manutenção industrial. Mais de 19 anos de atuação técnica contribuem para a análise de problemas, definição de requisitos e validação funcional. Conhecimentos em HTML, CSS, JavaScript e fundamentos de Python.
 Conhecimentos técnicos
 Conhecimentos aplicados em projetos web: HTML5, HTML semântico, formulários, CSS3, Flexbox, interfaces responsivas e JavaScript; Git, GitHub, GitHub Pages e Netlify.
 Fundamentos de Python: variáveis, tipos de dados, operadores, estruturas condicionais, repetição e funções.
-Tecnologias presentes em projetos e estudos com apoio de IA: Python, FastAPI, Jinja2, React, Vite, Node.js, Express, SQL e SQLite. Ferramentas: VS Code, Cursor e OpenAI/Codex.
+Tecnologias presentes em projetos e estudos: Python, FastAPI, Jinja2, React, Vite, Node.js, Express, SQL e SQLite. Ferramentas: VS Code e Cursor.
 Experiência de domínio: manutenção industrial, PCM, SAP, SAP IW41, SAP MM e TOTVS Datasul; especificação de regras de negócio e testes funcionais.
 Projetos de software
-Participação na definição de problemas, requisitos, regras de negócio, testes funcionais e evolução das soluções. Geração, revisão e depuração de código com apoio de IA.
+Participação na definição de problemas, requisitos, regras de negócio, testes funcionais e evolução das soluções.
 Dashboard PCM — Sistema de gestão de manutenção
 Ordens de serviço, indicadores mensais, perfis de acesso, importação SAP e banco SQLite. Tecnologias: React, Vite, Node.js, Express, SQLite e Chart.js.
 MyCart — Aplicativo local de carteira de investimentos

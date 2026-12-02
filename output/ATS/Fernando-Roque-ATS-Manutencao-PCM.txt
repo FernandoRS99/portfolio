@@ -46,7 +46,7 @@ Definição de requisitos, regras de negócio e validação funcional de sistema
 IW41 App
 Idealização e validação de interface para apoiar apontamentos de manutenção no SAP IW41, com HTML, CSS, JavaScript e SAP GUI Script.
 Otimização dos apontamentos pelos técnicos, com aumento da eficiência e da precisão dos dados. Redução de 80% no tempo por ordem apontada, antes entre 20 e 50 minutos, conforme o tamanho da ordem.
-Projetos desenvolvidos com apoio de IA na geração e revisão de código, conectando experiência industrial à especificação e aos testes das soluções. Apresentações: fernandoroque.netlify.app.
+Projetos que conectam a experiência industrial à definição de requisitos, regras de negócio e testes das soluções. Apresentações: fernandoroque.netlify.app.
 Idiomas e informações adicionais
 Inglês técnico: leitura avançada de documentação técnica, escrita intermediária e conversação básica.
 CNH: categoria B.
