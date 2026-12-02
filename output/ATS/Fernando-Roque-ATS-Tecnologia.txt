@@ -11,7 +11,7 @@ Profissional em transição para tecnologia, com disciplinas de Engenharia da Co
 Conhecimentos técnicos
 Conhecimentos aplicados em projetos web: HTML5, HTML semântico, formulários, CSS3, Flexbox, interfaces responsivas e JavaScript; Git, GitHub, GitHub Pages e Netlify.
 Fundamentos de Python: variáveis, tipos de dados, operadores, estruturas condicionais, repetição e funções.
-Tecnologias presentes em projetos e estudos: Python, FastAPI, Jinja2, React, Vite, Node.js, Express, SQL e SQLite. Ferramentas: VS Code e Cursor.
+Tecnologias presentes em projetos e estudos: Python, FastAPI, Jinja2, React, Vite, Node.js, Express, SQL e SQLite. Ferramentas: VS Code e Cursor. Uso Codex e Claude como apoio na prototipação, revisão e depuração de código.
 Experiência de domínio: manutenção industrial, PCM, SAP, SAP IW41, SAP MM e TOTVS Datasul; especificação de regras de negócio e testes funcionais.
 Projetos de software
 Participação na definição de problemas, requisitos, regras de negócio, testes funcionais e evolução das soluções.

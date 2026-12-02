@@ -2,7 +2,7 @@
 
 Sou técnico eletromecânico, com mais de 19 anos de experiência em manutenção industrial, utilidades e Planejamento e Controle da Manutenção (PCM). Concluí as disciplinas de Engenharia da Computação e tenho colação de grau prevista para 17/12/2026.
 
-Neste portfólio, apresento projetos que conectam minha experiência em manutenção, SAP e processos industriais ao desenvolvimento de software. Identifico necessidades da operação, defino requisitos e regras de negócio, testo as soluções e acompanho sua evolução. Uso ferramentas de inteligência artificial como apoio para estudar, gerar, revisar e depurar código.
+Neste portfólio, apresento projetos que conectam minha experiência em manutenção, SAP e processos industriais ao desenvolvimento de software. Identifico necessidades da operação, defino requisitos e regras de negócio, testo as soluções e acompanho sua evolução. Uso Codex e Claude como apoio nos estudos, na prototipação, na revisão e na depuração de código.
 
 ## Currículos
 
