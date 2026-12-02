@@ -44,7 +44,7 @@ Projetos de tecnologia aplicados à manutenção
 Dashboard PCM
 Definição de requisitos, regras de negócio e validação funcional de sistema para ordens de serviço, indicadores de manutenção, perfis de acesso e importação SAP. Tecnologias presentes no projeto: React, Node.js, Express, SQLite e Chart.js.
 IW41 App
-Idealização e validação de interface para apoiar apontamentos de manutenção no SAP IW41, com HTML, CSS, JavaScript e SAP GUI Script.
+Idealização e validação de interface para apoiar apontamentos de manutenção na transação IW41 do SAP, com HTML, CSS, JavaScript e SAP GUI Scripting.
 Otimização dos apontamentos pelos técnicos, com aumento da eficiência e da precisão dos dados. Redução de 80% no tempo por ordem apontada, antes entre 20 e 50 minutos, conforme o tamanho da ordem.
 Projetos que conectam a experiência industrial à definição de requisitos, regras de negócio e testes das soluções. Apresentações: fernandoroque.netlify.app.
 Idiomas e informações adicionais

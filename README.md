@@ -29,7 +29,7 @@ Tecnologias utilizadas no projeto: React, Vite, JavaScript, Node.js, Express, SQ
 
 Idealizei e validei uma interface para facilitar os apontamentos de manutenção feitos pelos técnicos na transação IW41 do SAP. O processo anterior levava de 20 a 50 minutos por ordem, conforme seu tamanho. Com o aplicativo, reduzi esse tempo em 80% e melhorei a eficiência e a precisão dos dados registrados.
 
-Tecnologias utilizadas no projeto: HTML, CSS, JavaScript e SAP GUI Script.
+Tecnologias utilizadas no projeto: HTML, CSS, JavaScript e SAP GUI Scripting.
 
 ### MyCart
 

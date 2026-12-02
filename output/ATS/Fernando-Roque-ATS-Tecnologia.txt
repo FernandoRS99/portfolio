@@ -12,7 +12,7 @@ Conhecimentos técnicos
 Conhecimentos aplicados em projetos web: HTML5, HTML semântico, formulários, CSS3, Flexbox, interfaces responsivas e JavaScript; Git, GitHub, GitHub Pages e Netlify.
 Fundamentos de Python: variáveis, tipos de dados, operadores, estruturas condicionais, repetição e funções.
 Tecnologias presentes em projetos e estudos: Python, FastAPI, Jinja2, React, Vite, Node.js, Express, SQL e SQLite. Ferramentas: VS Code e Cursor. Uso Codex e Claude como apoio na prototipação, revisão e depuração de código.
-Experiência de domínio: manutenção industrial, PCM, SAP, SAP IW41, SAP MM e TOTVS Datasul; especificação de regras de negócio e testes funcionais.
+Experiência de domínio: manutenção industrial, PCM, SAP MM, SAP GUI Scripting e TOTVS Datasul; especificação de regras de negócio e testes funcionais.
 Projetos de software
 Participação na definição de problemas, requisitos, regras de negócio, testes funcionais e evolução das soluções.
 Dashboard PCM — Sistema de gestão de manutenção
@@ -20,7 +20,7 @@ Ordens de serviço, indicadores mensais, perfis de acesso, importação SAP e ba
 MyCart — Aplicativo local de carteira de investimentos
 Migração de controles de planilha para aplicação com lançamentos, aportes e acompanhamento de renda passiva. Tecnologias: Python, FastAPI, Jinja2, SQLite, HTML, CSS, JavaScript e PyInstaller. Código privado; apresentação pública sem dados sensíveis.
 IW41 App — Apoio a apontamentos no SAP
-Interface para rotinas de apontamento de manutenção. Tecnologias: HTML, CSS, JavaScript e SAP GUI Script.
+Interface para rotinas de apontamento de manutenção. Tecnologias: HTML, CSS, JavaScript e SAP GUI Scripting.
 Otimização dos apontamentos pelos técnicos, com aumento da eficiência e da precisão dos dados. Redução de 80% no tempo por ordem apontada, antes entre 20 e 50 minutos, conforme o tamanho da ordem.
 Escala de Trabalho 3x3
 Calendário web para organização de turnos, com identificação visual por cores. Tecnologias: HTML, CSS e JavaScript. Portfólio: fernandoroque.netlify.app.
