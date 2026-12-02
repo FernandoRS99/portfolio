@@ -1,134 +1,50 @@
-# Portfólio - Fernando Roque dos Santos
+# Portfólio — Fernando Roque dos Santos
 
-Portfólio desenvolvido para apresentar projetos reais criados durante meus estudos em desenvolvimento web e engenharia de software.
+Sou técnico eletromecânico, com mais de 19 anos de experiência em manutenção industrial, utilidades e Planejamento e Controle da Manutenção (PCM). Concluí as disciplinas de Engenharia da Computação e tenho colação de grau prevista para 17/12/2026.
 
-Sou Técnico Eletromecânico com mais de 19 anos de experiência em manutenção industrial. Concluí as disciplinas de Engenharia da Computação, com colação de grau prevista para 17/12/2026. Desenvolvo aplicações web e ferramentas digitais que conectam manutenção, PCM, SAP e automação ao software.
-
-Os projetos foram construídos com apoio de ferramentas de inteligência artificial, especialmente OpenAI/Codex, para estudo, geração e revisão de código. Minha participação inclui a definição dos problemas, requisitos, regras de negócio, testes funcionais e evolução das soluções. Continuo aprofundando minha autonomia técnica nas tecnologias utilizadas.
-
----
+Neste portfólio, apresento projetos que conectam minha experiência em manutenção, SAP e processos industriais ao desenvolvimento de software. Identifico necessidades da operação, defino requisitos e regras de negócio, testo as soluções e acompanho sua evolução. Uso ferramentas de inteligência artificial como apoio para estudar, gerar, revisar e depurar código.
 
 ## Currículos
 
-- [Manutenção industrial e PCM](curriculo.html): experiência em manutenção eletromecânica, utilidades e planejamento de manutenção.
-- [Tecnologia](curriculo-tecnologia.html): projetos de desenvolvimento web, Python e automação.
+- [Manutenção industrial e PCM](curriculo.html) — minha experiência em eletromecânica, utilidades, automação e planejamento de manutenção.
+- [Tecnologia](curriculo-tecnologia.html) — meus projetos de desenvolvimento web, Python e automação de processos.
 
-Cada página oferece versões em PDF e Word. Os currículos apresentam informações profissionais e links de contato para candidaturas.
+As duas versões estão disponíveis online e para download em PDF e Word.
 
----
+## Experiência e tecnologias
 
-## Experiência e Tecnologias
+Minha experiência profissional está concentrada em manutenção industrial, PCM, análise de falhas, indicadores de manutenção, SAP e TOTVS Datasul. Nos projetos de software, trabalho com HTML, CSS e JavaScript e estudo Python, React, Node.js, bancos de dados e integrações. Utilizo Git e GitHub para versionamento e Netlify e GitHub Pages para publicação.
 
-As tecnologias abaixo representam níveis diferentes de experiência. A presença nesta lista não significa domínio avançado de todas elas.
+As tecnologias citadas abaixo representam níveis diferentes de prática e estudo; cada projeto mostra onde foram aplicadas.
 
-### Experiência profissional consolidada
-
-- Manutenção industrial, automação e utilidades
-- PCM, indicadores de manutenção e análise de falhas
-- SAP MM, SAP IW41 e SAP GUI Script
-- Melhoria contínua e ferramentas da qualidade
-
-### Conhecimento aplicado em projetos web
-
-- HTML5, CSS3 e JavaScript
-- Git e GitHub
-- GitHub Pages e Netlify
-
-### Tecnologias presentes em projetos e estudos com apoio de IA
-
-- Python, FastAPI e Jinja2
-- React, Vite, Node.js e Express
-- SQL, SQLite, NoSQL e MongoDB
-- Chart.js, Cloudflare e OpenAI/Codex
-- VS Code e Cursor
-
----
-
-## Projetos em Destaque
+## Projetos
 
 ### Dashboard PCM
 
-Sistema operacional para Planejamento e Controle de Manutenção com login por perfis, ordens de serviço, KPIs mensais, ranking por técnico, importação SAP, viewer público e banco SQLite.
+Participei da definição dos requisitos, das regras de negócio e dos testes funcionais de um sistema para gestão de ordens de serviço e indicadores de manutenção. O projeto inclui perfis de acesso, importação de dados do SAP, indicadores mensais e visualização de resultados.
 
-Tecnologias: React, Vite, JavaScript, Node.js, Express, SQLite, Chart.js, OpenAI API, Cloudflare e GitHub Pages.
-
----
-
-### MyCart
-
-Aplicativo web local para carteira de investimentos, migrando controles de planilha para Python com banco SQLite, lançamentos, aportes, renda passiva, cotações e empacotamento Windows.
-
-Tecnologias: Python, FastAPI, Jinja2, SQLite, HTML, CSS, JavaScript, openpyxl, Requests, Google Sheets CSV, Yahoo Finance HTTP e PyInstaller.
-
-Código privado; apresentação pública com prints do app e trechos de código sem dados sensíveis.
-
----
-
-### Escala de Trabalho 3x3
-
-Aplicação web para gerenciamento de escalas de trabalho utilizando calendário visual com identificação por cores para facilitar a organização de turnos.
-
-Tecnologias: HTML, CSS e JavaScript.
-
----
+Tecnologias utilizadas no projeto: React, Vite, JavaScript, Node.js, Express, SQLite e Chart.js.
 
 ### IW41 App
 
-Interface desenvolvida para apoiar o processo de apontamento de manutenção relacionado à transação IW41 do SAP.
+Idealizei e validei uma interface para facilitar os apontamentos de manutenção feitos pelos técnicos na transação IW41 do SAP. O processo anterior levava de 20 a 50 minutos por ordem, conforme seu tamanho. Com o aplicativo, reduzi esse tempo em 80% e melhorei a eficiência e a precisão dos dados registrados.
 
-Otimização dos apontamentos pelos técnicos, com aumento da eficiência e da precisão dos dados. Redução de 80% no tempo por ordem apontada, antes entre 20 e 50 minutos, conforme o tamanho da ordem. Resultado operacional informado pelo titular em 02/12/2026; esta revisão não realizou medição independente.
+Tecnologias utilizadas no projeto: HTML, CSS, JavaScript e SAP GUI Script.
 
-Integração entre manutenção industrial e desenvolvimento de software.
+### MyCart
 
-Tecnologias: HTML, CSS, JavaScript, SAP IW41, SAP MM e SAP GUI Script.
+Transformei controles de uma planilha de investimentos em uma aplicação local para registrar lançamentos, aportes e acompanhar renda passiva. O projeto usa Python, FastAPI, Jinja2 e SQLite e pode ser empacotado para Windows. O código é privado; apresento no portfólio imagens da interface sem dados financeiros pessoais.
 
----
+### Escala de Trabalho 3x3
 
-### Pousada Secret
+Criei um calendário web para organizar turnos de trabalho, com identificação visual por cores. Utilizei HTML, CSS e JavaScript.
 
-Website institucional para apresentação de hospedagem e informações turísticas com layout moderno e responsivo.
+### Projetos de estudo em front-end
 
-Tecnologias: HTML e CSS.
+Também desenvolvi páginas responsivas para **Pousada Secret**, **Pet Boutique** e **Cafeteria Manhattan** como prática de HTML e CSS, organização visual e apresentação de serviços.
 
----
+## Links
 
-### Pet Boutique
-
-Website institucional para pet shop com apresentação de serviços e produtos.
-
-Tecnologias: HTML e CSS.
-
----
-
-### Cafeteria Manhattan
-
-Website institucional desenvolvido para cafeteria com foco em experiência visual e apresentação do ambiente.
-
-Tecnologias: HTML e CSS.
-
----
-
-## Versionamento
-
-Código versionado utilizando Git e hospedado no GitHub.
-
----
-
-## Autor
-
-Fernando Roque dos Santos
-
-Portfólio de Projetos  
-https://fernandoroque.netlify.app/
-
-Currículo Online  
-https://fernandoroque.netlify.app/curriculo.html
-
-GitHub Pages  
-https://fernandors99.github.io/portfolio/
-
-GitHub  
-https://github.com/FernandoRS99
-
-LinkedIn  
-https://www.linkedin.com/in/fernandoroquedossantos
+- [Portfólio online](https://fernandoroque.netlify.app/)
+- [GitHub Pages](https://fernandors99.github.io/portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/fernandoroquedossantos)
