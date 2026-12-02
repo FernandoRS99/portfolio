@@ -5,23 +5,23 @@ E-mail: fernando_roquedossantos@hotmail.com
 LinkedIn: linkedin.com/in/fernandoroquedossantos
 Portfólio: fernandoroque.netlify.app — GitHub: github.com/FernandoRS99
 Resumo profissional
-Técnico Eletromecânico com mais de 19 anos de experiência em manutenção industrial, utilidades e Planejamento e Controle de Manutenção (PCM). Atuação nos setores químico, cosmético e de manufatura, com manutenção preventiva e corretiva, diagnóstico de falhas e gestão de ordens de serviço em SAP e TOTVS Datasul. Experiência com automação industrial, equipes de lubrificação e melhoria contínua.
+Técnico Eletromecânico com mais de 19 anos em manutenção industrial, utilidades e Planejamento e Controle de Manutenção (PCM). Experiência em manutenção preventiva e corretiva, automação, diagnóstico de falhas e gestão de ordens em SAP e TOTVS Datasul nos setores químico, cosmético e de manufatura.
 Competências técnicas
-Manutenção eletromecânica: motores, bombas, redutores, válvulas, painéis elétricos, subestações e grupos geradores; leitura de diagramas elétricos, hidráulicos e pneumáticos.
+Manutenção eletromecânica: motores, bombas, redutores, válvulas, painéis de comando, subestações e geradores; leitura de diagramas elétricos, esquemas pneumáticos e desenhos mecânicos.
 Utilidades: Estações de Tratamento de Água (ETA) e de Efluentes (ETE), caldeiras, vapor, trocadores de calor, compressores, ar comprimido e vácuo.
-Automação: CLPs Siemens, sensores, instrumentação de campo, inversores de frequência e soft starters Siemens, WEG, Danfoss, ABB, Allen-Bradley e Schneider Electric.
-PCM e gestão: ordens de manutenção, análise de falhas, backlog, indicadores MTBF e MTTR, SAP, TOTVS Datasul, PDCA, 5W2H, Kaizen e Ishikawa.
+Automação: suporte a CLPs Siemens com diagnóstico, medições, leitura de parâmetros, configuração de IHM e troca de componentes; sensores, inversores e soft starters.
+PCM e confiabilidade: SAP MM, TOTVS Datasul, ordens, backlog, MTBF e MTTR; conhecimentos em TPM e manutenção preditiva, análise de vibração, termografia, Ishikawa e 5W2H.
 Experiência profissional
 Eletromecânico Industrial — In-Haus Industrial
 Atuação no Grupo Boticário, São José dos Pinhais, PR. 09/2023 – Atual.
 Execução de manutenção preventiva e corretiva em instalações e equipamentos eletromecânicos, painéis elétricos, subestações e grupos geradores.
 Diagnóstico e reparo de bombas, redutores, válvulas, caldeiras, trocadores de calor, compressores e sopradores em sistemas de utilidades.
 Configuração e manutenção de inversores e soft starters; suporte a CLPs Siemens, sensores e instrumentação de campo.
-Gestão de ordens de manutenção em SAP e elaboração de relatórios técnicos.
+Inspeções termográficas em painéis elétricos do Grupo Boticário com câmera Fluke; gestão de ordens de manutenção em SAP e elaboração de relatórios técnicos.
 Supervisor PCM / Técnico Mecânico — Caltec Química Industrial
 Itaperuçu, PR. 04/2015 – 03/2023.
 Planejamento e controle de manutenção industrial, supervisão da equipe de lubrificação e gestão de ordens de serviço no TOTVS Datasul.
-Análise de falhas e relatórios de manutenção; participação em projetos de nacionalização e recuperação de peças mecânicas.
+Análise de falhas e vibração com medidor Teknikao NK600; termografia com câmera FLIR da série Ex Pro; relatórios de manutenção e projetos de nacionalização e recuperação de peças mecânicas.
 Eletromecânico — Polionda
 São José dos Pinhais, PR. 2012 – 2014.
 Manutenção eletromecânica em extrusoras e injetoras CNC, sistemas pneumáticos e hidráulicos e inversores de frequência.
@@ -35,6 +35,7 @@ Conclusão: 2011.
 Cursos e qualificações
 Qualificação Profissional em Mecânica Industrial — SENAI, 1.260 h.
 Fundamentos Básicos do SAP — curso concluído em 2021.
+Estudos práticos em CODESYS aplicados a CLPs — em andamento.
 Excel 2016 Básico, Intermediário e Avançado — Fundação Bradesco, 65 h.
 Engenharia Reversa para Virtualização de Objetos com Onshape, 30 h; Leitura, Interpretação e Montagem de Comandos Elétricos com CADSIMU, 30 h.
 Treinamentos realizados: NR 10 Complementar – SEP, 40 h; NR 20 Intermediário Classe III, 16 h; NR 35, 8 h (2022); NR 33 Trabalhador e Vigia, 16 h.
